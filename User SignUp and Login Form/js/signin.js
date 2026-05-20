@@ -19,8 +19,6 @@ function loginHandler() {
     alert("Invalid email or password");
     return;
   }
-
-  alert("Login successfully!");
 }
 
 signInBtn.addEventListener("click", loginHandler);
